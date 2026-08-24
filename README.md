@@ -1,55 +1,59 @@
-<div id="header" align="center">
-  <img src='https://c.tenor.com/NOYF3f82b_gAAAAC/programmer.gif' alt="programmer GIF" width="20%" height="10%" styles="border:1px solid gray;border-radius:50%"/>
-  <h1>MWENEDATA Apotre👋</h1>
-  <div id="badges">
-  <a href="https://www.linkedin.com/in/m-apotre-2627b6225">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-  <a href="your-youtube-URL">
-    <img src="https://img.shields.io/badge/YouTube-red?style=for-the-badge&logo=youtube&logoColor=white" alt="Youtube Badge"/>
-  </a>
-  <a href="your-twitter-URL">
-    <img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter Badge"/>
-  </a>
+<div align="center">
+  <h1>MWENEDATA Apotre</h1>
+  <p><strong>Backend & Systems Engineer | AI Systems & Infrastructure</strong></p>
+
+  <p>
+    <a href="https://www.linkedin.com/in/m-apotre-2627b6225">
+      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://github.com/Hallcoder">
+      <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+  </p>
+
+  <img src="https://komarev.com/ghpvc/?username=Hallcoder&style=flat-square&color=007acc" alt="Profile Views" />
 </div>
-  <img src="https://komarev.com/ghpvc/?username=Hallcoder&style=flat-square&color=blue" alt="" width="10%" height="5%"/>
+
+---
+
+### ⚙️ Overview
+
+Backend engineer specialized in distributed architectures, high-performance APIs, database optimization, and modern AI application workflows. Currently deepening mathematical foundations in discrete math, computational logic, and low-level computer science.
+
+- 🛠️ **Core Focus:** Distributed Systems, High-Throughput APIs, & AI Orchestration.
+- 📐 **Foundations:** Discrete Mathematics, Graph Theory, & Applied CS.
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+**Core Languages & Systems**  
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**AI & RAG Systems**  
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-FF6F61?style=for-the-badge&logo=git&logoColor=white)
+![Vector DBs](https://img.shields.io/badge/Vector_DBs-Pinecone%2FChroma%2FQdrant-0052CC?style=for-the-badge)
+![RAG Pipelines](https://img.shields.io/badge/RAG_Architectures-Advanced-FF9900?style=for-the-badge)
+
+**Backend, Infra & Automation**  
+![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-FF6584?style=for-the-badge&logo=n8n&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+### 📊 GitHub Activity
+
+<div align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=Hallcoder&theme=dark&show_icons=true" alt="GitHub Stats" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Hallcoder&theme=dark&layout=compact" alt="Top Languages" width="48%" />
 </div>
-  <div>
-  - 👋 Hi, I’m <strong>MWENEDATA Apotre</h1> 
-  <div>
-  </div>
-  - 🌱 Software Engineer and  FullStack developer in the MERN Stack <br >
-  - Open Source Contributor. <br />
-  - Currently looking for a job opportunity....  👋 
-  
-  </div>
-So far I have the MERN stack skills under my sleeves in additional to TypeScript,C,PHP,MYSQL AND C++ solid knowledge.
-<div id="tools and languages">
-  <h1>:hammer_and_wrench: Languages and Tools :</h1>
-  <div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original-wordmark.svg" title="React" alt="React" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/materialui/materialui-original.svg" title="Material UI" alt="Material UI" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/flutter/flutter-original.svg" title="Flutter" alt="Flutter" width="40" height="40"/>&nbsp;
-     <img src="https://github.com/devicons/devicon/blob/master/icons/sass/sass-original.svg" title="Sass" alt="Sass" width="40" height="40"/>&nbsp;
-   <img src="https://github.com/devicons/devicon/blob/master/icons/dart/dart-original.svg" title="Dart" alt="DART" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/redux/redux-original.svg" title="Redux" alt="Redux " width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3" alt="CSS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/vuejs/vuejs-original.svg" title="Vue"  alt="VUe" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL"  alt="MySQL" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" title="NodeJS" alt="NodeJS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" **alt="Git" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/sanity/sanity-original-wordmark.svg" title="Git" **alt="Sanity" width="40" height="40"/>
-</div>
-</div>
-<div>
-  <h1>:fire: My Stats :</h1>
-  <img src='https://github-readme-stats.vercel.app/api?username=Hallcoder&theme=dark&show_icons=true'
-</div><br>
-  <img src='https://github-readme-stats.vercel.app/api/top-langs/?username=Hallcoder&layout=compact&theme=dark)](https://github.com/anuraghazra/github-readme-stats' />
-<!---
-Hallcoder/Hallcoder is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
