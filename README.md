@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>MWENEDATA Apotre</h1>
+  <h1>Apotre Mwenedata</h1>
   <p><strong>Backend & Systems Engineer | AI Systems & Infrastructure</strong></p>
 
   <p>
